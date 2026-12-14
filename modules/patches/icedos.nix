@@ -13,7 +13,6 @@
         cosmic-osd
         cosmic-panel
         pop-gtk-theme
-        xdg-desktop-portal-cosmic
         ;
 
       inherit (cosmic-applets)
